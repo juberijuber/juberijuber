@@ -1,4 +1,4 @@
-<img src="./Banner.png"/>
+<img src="./Banner2.png"/>
 
 <h1 align="center">Hi 👋, I'm Juber B</h1>
 
